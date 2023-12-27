@@ -12,3 +12,4 @@ I am following these books:
 ## My coding
 
 1. [[hello-world]]
+2. [[guessing-game]]
